@@ -1,4 +1,4 @@
-// user.jv.js v1.0.0
+// user.jv.js v1.0.1
 // JVID 影片目录 + 点播：目录来自你自己的服务（JVID 公开 API），点播走云端转存。
 // 服务地址不在文件里写死，装好后在模块设置里的“服务地址”自己填一次
 // （你的 Worker 地址）；填好打开一次列表，地址就记住了，详情页直接用。
@@ -22,7 +22,7 @@
 var WidgetMetadata = {
   id: "user.jv",
   title: "JV",
-  version: "1.0.0",
+  version: "1.0.1",
   requiredVersion: "0.0.7",
   description: "JVID 影片目录 + 点播",
   globalParams: [
